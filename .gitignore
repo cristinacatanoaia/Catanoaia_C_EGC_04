@@ -1,0 +1,6 @@
+bin/
+obj/
+.vs/
+*.sln
+.DS_Store
+.DS_Store
